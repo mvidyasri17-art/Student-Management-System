@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+
+        <p>Manage your student records easily</p>
+
+        <!-- Register Student -->
+        <div class="form-box">
+
+            <h2>Register Student</h2>
+
+            <form id="studentForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Student Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Email"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    placeholder="Age"
+                    min="1"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="course"
+                    name="course"
+                    placeholder="Course"
+                    required
+                >
+
+                <button type="submit">Add Student</button>
+
+            </form>
+
+        </div>
+
+        <!-- Student Records -->
+        <div class="table-box">
+
+            <h2>Student Records</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList">
+                    <!-- Student records appear here -->
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
